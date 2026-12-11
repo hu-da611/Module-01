@@ -3,8 +3,7 @@ MISTAKE 1
 Young Traveller Grant (Galactic Housing Fund)
 If you are under 35, you can also get the **Young Traveller Grant**,
 which covers part of the rent of your new home. This grant is available to all private-sector employees under 35.
-- What the portal says (section §_):
-§2: Young people under 30 in an apprenticeship or vocational training.
+- What the portal says (section §2):Young people under 30 in an apprenticeship or vocational training.
 - How I found out:
 Manually by reading between the Official Benefits Portal and my AI answer and comparing the two answers.
 
@@ -12,8 +11,7 @@ MISTAKE 2
 - What the AI says:
 Large Family Bonus (Galactic Family Fund)
 With two dependent children, you can claim the **Large Family Bonus**, which refunds part of your moving costs. It is paid to families from two dependent children. You must apply within 6 months of the move.
-- What the portal says (section §_):
-§3: Galactic Family Fund
+- What the portal says (section §3):Galactic Family Fund
 Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected).
 - How I found out:
 Manually by reading between the Official Benefits Portal and my AI answer and comparing the two answers.
